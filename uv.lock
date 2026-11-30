@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.14' and sys_platform == 'win32'",
@@ -43,11 +43,11 @@ wheels = [
 
 [[package]]
 name = "certifi"
-version = "2026.6.17"
+version = "2026.11.20"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/c9/c7/424b75da314c1045981bd9777432fad05a9e0c69daa4ed7e308bbaffe405/certifi-2026.6.17.tar.gz", hash = "sha256:024c88eeec92ca068db80f02b8b07c9cef7b9fe261d1d535abfd5abd6f6af432", size = 134594, upload-time = "2026-06-17T10:31:07.894Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/51/33/4cd27639502f010084bcef7a2036391dd637439901341ce1a530f36f6e51/certifi-2026.11.20.tar.gz", hash = "sha256:af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e", size = 128901, upload-time = "2026-11-20T23:37:49.522Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ef/2f/c5464532e965badff2f4c4c1a3a83f5697f0d7c407ed0cda44aaa99bb451/certifi-2026.6.17-py3-none-any.whl", hash = "sha256:2227dcbaafe0d2f59279d1762ddddc37783ed4354594f194ffc31d20f41fc3db", size = 133289, upload-time = "2026-06-17T10:31:06.348Z" },
+    { url = "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl", hash = "sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f", size = 127913, upload-time = "2026-11-20T23:37:48.117Z" },
 ]
 
 [[package]]
@@ -1064,16 +1064,19 @@ wheels = [
 
 [[package]]
 name = "scalecodec"
-version = "1.2.12"
+version = "1.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "base58" },
+    { name = "certifi" },
+    { name = "idna" },
     { name = "more-itertools" },
     { name = "requests" },
+    { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b8/3c/4c3e3fa0efd75eb1e00b9bd6ccce8e0018e0789bff35d76cc9ce554354d0/scalecodec-1.2.12.tar.gz", hash = "sha256:aa54cc901970289fe64ae01edf076f25f60f8d7e4682979b827cab73dde74393", size = 150568, upload-time = "2025-10-16T14:01:55.231Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/fa/5f/af4cce0a3f6357ca1dc6afbf0d02c2636f4dec58f2f2d46b688a95ede36a/scalecodec-1.3.0.tar.gz", hash = "sha256:53092f2759298bd21d911dd4112ea3d87434a6818032da2278e1f4211cd90705", size = 153581, upload-time = "2026-11-25T14:34:22.736Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9f/e0/a080f62ccb71ace2330081badae678d2f5349078388459a60af927814695/scalecodec-1.2.12-py3-none-any.whl", hash = "sha256:b9de1a2d3d98b9e4285804478d8f5f13b3787ebc4d05625eb0054add7feebe45", size = 99164, upload-time = "2025-10-16T14:01:53.517Z" },
+    { url = "https://files.pythonhosted.org/packages/03/1a/340fa876cce43faf4e16863f7f8d757775f57ca7fcf687f327caf8443032/scalecodec-1.3.0-py3-none-any.whl", hash = "sha256:8481ac9284c5891d83f13309c45ce51764c9981487b2f39ecd3bbe8689bc6c7b", size = 100106, upload-time = "2026-11-25T14:34:21.533Z" },
 ]
 
 [[package]]
@@ -1172,7 +1175,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "substrate-interface"
-version = "1.8.1"
+version = "1.9.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "base58" },
@@ -1192,9 +1195,9 @@ dependencies = [
     { name = "websocket-client" },
     { name = "xxhash" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c5/3f/e1483635a892b84727187cf8ba8477a20e4036361202650a0bdb93eacf8b/substrate_interface-1.8.1.tar.gz", hash = "sha256:821be590fa4f3d9bc731b4c370341b57cd98ef3419c81289cd369bdeefc008de", size = 1455960, upload-time = "2026-01-20T15:26:28.371Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/60/c5/0e6eb1333397f7273cbc284c90fde8c42d2db04f9166582a620d39ef2ff1/substrate_interface-1.9.0.tar.gz", hash = "sha256:1c82bffd9671d7c27a12b54d56a742aa4ae8787ac21240e07e42008752a0f9c2", size = 1458108, upload-time = "2026-11-26T11:51:36.715Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c7/2e/d6e2bb34473bfc8b6e915a21ee1a5dbf67c57dff8abea407e4e46cee5d83/substrate_interface-1.8.1-py3-none-any.whl", hash = "sha256:07737b0dc86fb8962ec09c3518577556534f9ffa58ef1164fc70ffe8a5c54837", size = 1461481, upload-time = "2026-01-20T15:26:26.663Z" },
+    { url = "https://files.pythonhosted.org/packages/c3/46/ab19f48604991858df56a667a49a08973f4ac7e11a71bea4d1af500c257c/substrate_interface-1.9.0-py3-none-any.whl", hash = "sha256:13d424862b9073bdcba0d620a71f537b08c1b9a3ee89c3b6049413c14b47fdf8", size = 1461729, upload-time = "2026-11-26T11:51:35.247Z" },
 ]
 
 [[package]]
